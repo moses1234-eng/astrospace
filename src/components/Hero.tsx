@@ -44,7 +44,7 @@ const Hero = () => {
           </div>
           
           <h1 className="text-5xl md:text-7xl font-bold text-foreground">
-            Hi! I'm <span className="bg-gradient-cosmic bg-clip-text text-transparent">Your Name</span>,<br />
+            Hi! I'm <span className="bg-gradient-cosmic bg-clip-text text-transparent">Moses</span>,<br />
             Web Designer
           </h1>
           
@@ -54,7 +54,7 @@ const Hero = () => {
           </div>
           
           <p className="text-lg text-muted-foreground max-w-xl">
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco.
+          I'm passionate about crafting clean, user-friendly, and visually engaging websites. With a strong focus on responsive design and performance, I aim to turn ideas into digital realities that not only look great but also deliver seamless user experiences across all devices.
           </p>
           
           <Button className="bg-primary hover:bg-primary/90 text-primary-foreground shadow-[var(--glow-primary)] transition-all">
